@@ -1,7 +1,7 @@
 {
   "source": "real",
   "product": "jubaopen-stock-picker",
-  "generatedAt": "2026-12-15T03:59:25.073297Z",
+  "generatedAt": "2026-12-16T03:06:20.427903Z",
   "readiness": {
     "allRequiredReady": false,
     "canStartMvpScanner": false,
